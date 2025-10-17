@@ -1,0 +1,2 @@
+source /home/wachcio/esp/Projekty/blink-led/build/gdbinit/symbols
+source /home/wachcio/esp/Projekty/blink-led/build/gdbinit/connect
